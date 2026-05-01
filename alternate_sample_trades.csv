@@ -1,0 +1,5 @@
+Trade Date,Symbol,Side,Qty,Fill Price,Strategy
+2024-01-08,AAPL,Buy,10,185.50,Growth
+2024-01-22,AAPL,Sell,10,193.20,Growth
+2024-02-02,MSFT,Buy,6,410.30,Value
+2024-02-08,MSFT,Sell,6,405.10,Values

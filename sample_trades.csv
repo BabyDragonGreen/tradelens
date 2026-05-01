@@ -1,0 +1,7 @@
+date,ticker,action,quantity,price,thesis
+2026-01-10,AAPL,BUY,10,190,growth
+2026-01-20,AAPL,SELL,10,198,growth
+2026-02-01,MSFT,BUY,5,410,value
+2026-02-12,MSFT,SELL,5,402,value
+2026-02-15,NVDA,BUY,3,120,momentum
+2026-02-28,NVDA,SELL,3,132,momentum
